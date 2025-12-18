@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRODUCT - Innovatronix, Inc.</title>
+    <link rel="icon" href="assets/logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html">
+            <div class="logo">
+                <source media="(orientation: landscape)" srcset="assets/logo.jpg" width="50" height="50">
+                <source media="(orientation: portrait)" srcset="assets/logo.jpg" width="50" height="50">
+                <img src="assets/logo.jpg" alt="logo" width="50" height="50">
+                <h4>Innovatronix</h4>
+            </div>
+        </a>
+
+        <nav id="navMenu">
+            <a href="index.html#products">Home</a>
+            <a href="#"><b>Products</b></a>
+            <a href="index.html#blogs">Blog</a>
+            <a href="index.html#career">Career</a>
+            <a href="contact.php">Contact</a>
+            <a href="about.html">About</a>
+            <button id="themeToggle" class="theme-toggle">🌙</button>
+        </nav>
+
+        <div class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="section" id="products"> <br>
+        <h1>Photography Gear & Accessories</h1>
+        <p>Innovatronix photography equipment catering to the needs of
+            photographers and imaging professionals</p>
+    </section>
+
+    <section class="ElectronicD">
+        <div class="ElectronicD-grid">
+
+            <div class="ElectronicD-item">
+                <img src="assets/product3.1.jpg" alt="Innovatronix CPFlash 550W">
+                <h4>Innovatronix CPFlash 550W</h4>
+                <p>A high-powered, portable LED flash system with wireless smartphone control, compatible
+                    with DSLR and mirrorless cameras for studio-quality lighting anywhere.</p>
+                <button class="btn open-modal" data-product="cpflash550w">View Details</button>
+            </div>
+
+            <div class="ElectronicD-item">
+                <img src="assets/product3.2.jpg" alt="Explorer XT3">
+                <h4>Explorer XT3</h4>
+                <p>A powerful portable power supply for professional photographers, capable of running
+                    multiple studio flashes with fast recycling times and high energy output.</p>
+                <button class="btn open-modal" data-product="explorerxt3">View Details</button>
+            </div>
+        </div>
+
+        <div class="ElectronicD-grid">
+
+            <div class="ElectronicD-item">
+                <img src="assets/product3.3.jpg" alt="Explorer XT SE">
+                <h4>Explorer XT SE</h4>
+                <p>A versatile power supply designed to reliably operate bi-voltage monolight units,
+                    providing extended shooting sessions with consistent flash performance.</p>
+                <button class="btn open-modal" data-product="explorerxtse">View Details</button>
+            </div>
+
+            <div class="ElectronicD-item">
+                <img src="assets/product3.4.jpg" alt="Explorer Mini">
+                <h4>Explorer Mini</h4>
+                <p>A compact yet powerful portable power source for photographers, supporting up to
+                    two flash units with quick recycling for on-location shoots.</p>
+                <button class="btn open-modal" data-product="explorermini">View Details</button>
+            </div>
+        </div>
+
+        <div class="ElectronicD-grid">
+
+            <div class="ElectronicD-item">
+                <img src="assets/product3.5.jpg" alt="SpeedFire">
+                <h4>SpeedFire</h4>
+                <p>An AC-powered external supply for speedlights that drastically reduces recycling
+                    time and delivers unlimited flashes for studio or fixed setup photography.</p>
+                <button class="btn open-modal" data-product="speedfire">View Details</button>
+            </div>
+
+            <div class="ElectronicD-item">
+                <img src="assets/product3.6.jpg" alt="SpeedFire II">
+                <h4>SpeedFire II</h4>
+                <p>An upgraded external power system for Canon speedlights featuring a dummy battery
+                    for cable-free operation and near-instantaneous flash recycling.</p>
+                <button class="btn open-modal" data-product="speedfireii">View Details</button>
+            </div>
+        </div>
+
+        <div class="ElectronicD-grid">
+
+            <div class="ElectronicD-item">
+                <img src="assets/product3.7.jpg" alt="Evo 3">
+                <h4>Evo 3</h4>
+                <p>A professional digital photo printing machine with continuous ink system for
+                    cost-effective production of wallet-size to A4 prints, ideal for photo businesses.</p>
+                <button class="btn open-modal" data-product="evo3">View Details</button>
+            </div>
+
+            <div></div>
+        </div>
+
+        <div id="product-modal" class="modal">
+            <div class="modal-dialog">
+                <button class="modal-close">&times;</button>
+
+                <div class="modal-left">
+                    <img class="modal-img" src="" alt="">
+                </div>
+
+                <div class="modal-right">
+                    <h2 class="modal-title"></h2>
+                    <p class="modal-desc"></p>
+
+                    <div class="modal-section section-features">
+                        <h3>Features</h3>
+                        <ul></ul>
+                    </div>
+
+                    <div class="modal-section section-inclusion">
+                        <h3>Inclusions</h3>
+                        <ul></ul>
+                    </div>
+
+                    <div class="modal-section section-complete">
+                        <h3>Complete Set</h3>
+                        <ul></ul>
+                    </div>
+
+                    <div class="modal-section section-standard">
+                        <h3>Standard Set</h3>
+                        <ul></ul>
+                    </div>
+
+                    <div class="modal-section section-technical">
+                        <h3>Technical Specifications</h3>
+                        <ul></ul>
+                    </div>
+
+                    <div class="modal-buttons">
+                        <button class="btn modal-manual-btn" style="margin-top: 20px; display: none;">Product
+                            Manual</button>
+                        <button class="btn modal-compatibility-btn"
+                            style="margin-top: 20px; display: none;">Compatibility List</button>
+                        <button class="btn modal-map-btn" style="margin-top: 20px; display: none;">View Locations
+                            Map</button>
+                    </div>
+
+                    <!-- Map container -->
+                    <div class="map-container" style="display: none;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-wrap">
+
+            <div class="footer-top">
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <div class="brand-row">
+                        <img src="assets/logo.jpg" alt="innovatronix logo" width="40" height="40">
+                        <span class="brand-name">Innovatronix</span>
+                    </div>
+
+                    <p class="brand-desc">
+                        Leading Philippine manufacturer of electronic scoreboards, imaging solutions, and power
+                        electronics since 1987.
+                    </p>
+
+                    <div class="socials">
+                        <a href="https://www.facebook.com/Innovatronix" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" aria-label="X">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/innovatronix-inc-" target="_blank"
+                            rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://www.youtube.com/user/innovatronix" aria-label="YouTube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div class="footer-links">
+                    <h4>Products</h4>
+                    <a href="product1.html">Electronic Scoreboards</a>
+                    <a href="product2.html">Power Solutions</a>
+                    <a href="product3.html">Photography Accessories</a>
+                    <a href="product4.html">Tronix Imaging</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Solutions</h4>
+                    <a href="#">Sports Venues</a>
+                    <a href="#">Events</a>
+                    <a href="#">Schools &amp; Institutions</a>
+                    <a href="#">Export Solutions</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Online Store</h4>
+                    <a href="https://www.innovatronix.com/shop/">Shopify</a>
+                    <a
+                        href="https://www.amazon.com/s?k=Innovatronix%2BInc&fbclid=IwAR2pZZyaT3_jooU_qqUYKgOxwjG9O96bOXOiO9OzBogqBX-oLMH4z9tg8AA&ref=bl_dp_s_web_0">Amazon</a>
+                    <a
+                        href="https://www.lazada.com.ph/shop/innovatronix-inc?path=index.htm&lang=en&pageTypeId=1">Lazada</a>
+                    <a href="https://shopee.ph/innovatronixinc?is_from_login=true">Shoppee</a>
+                    <a href="https://www.tiktok.com/@innovatronixincorporated">Tiktok</a>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+
+                    <div class="contact-row">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+63 (02) 8640 5888</span>
+                    </div>
+
+                    <div class="contact-row">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>info@innovatronix.com</span>
+                    </div>
+
+                    <div class="contact-row">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>
+                            Km 26 Sumulong Highway,<br />
+                            The Richdale Subdivision,<br />
+                            Antipolo, Rizal, Philippines
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom -->
+            <div class="footer-bottom">
+                <p>© 2025 Innovatronix, Inc. All rights reserved. | Est. 1987</p>
+
+                <div class="bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Shipping Policy</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <script src="backend/hamburger.js"></script>
+    <script src="backend/productmodal.js"></script>
+</body>
+
+</html>

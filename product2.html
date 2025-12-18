@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRODUCT - Innovatronix, Inc.</title>
+    <link rel="icon" href="assets/logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html">
+            <div class="logo">
+                <source media="(orientation: landscape)" srcset="assets/logo.jpg" width="50" height="50">
+                <source media="(orientation: portrait)" srcset="assets/logo.jpg" width="50" height="50">
+                <img src="assets/logo.jpg" alt="logo" width="50" height="50">
+                <h4>Innovatronix</h4>
+            </div>
+        </a>
+
+        <nav id="navMenu">
+            <a href="index.html#products">Home</a>
+            <a href="#"><b>Products</b></a>
+            <a href="index.html#blogs">Blog</a>
+            <a href="index.html#career">Career</a>
+            <a href="contact.php">Contact</a>
+            <a href="about.html">About</a>
+            <button id="themeToggle" class="theme-toggle">🌙</button>
+        </nav>
+
+        <div class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="section" id="products"> <br>
+        <h1>Energy Savers & Appliance Protectors</h1>
+        <p>These products are designed for easy use, coupled with significant functions that could spell
+            big savings</p>
+    </section>
+
+    <section class="ElectronicD">
+        <div class="ElectronicD-grid">
+
+            <div class="ElectronicD-item">
+                <img src="assets/product2.1.jpg" alt="Zeal 2.0 (12Vdc Mini UPS)">
+                <h4>Zeal 2.0 (12Vdc Mini UPS)</h4>
+                <p>A compact uninterruptible power supply designed to keep your router or modem running
+                    for up to 4 hours during power outages, ensuring continuous internet connectivity.</p>
+                <button class="btn open-modal" data-product="zeal2">View Details</button>
+            </div>
+
+            <div class="ElectronicD-item">
+                <img src="assets/product2.2.jpg" alt="Apliance Timer">
+                <h4>Appliance Timer</h4>
+                <p>An energy-saving device that automatically turns off appliances to prevent power surge
+                    damage, reduce electricity costs, and enhance home safety.</p>
+                <button class="btn open-modal" data-product="appliancetimer">View Details</button>
+            </div>
+        </div>
+
+        <div class="ElectronicD-grid">
+
+            <div class="ElectronicD-item">
+                <img src="assets/product2.3.jpg" alt="Ref Clock Saver">
+                <h4>Ref Clock Saver</h4>
+                <p>An electronic controller that optimizes refrigerator operation cycles to cut power
+                    consumption by nearly half while maintaining consistent cooling performance.</p>
+                <button class="btn open-modal" data-product="refclocksaver">View Details</button>
+            </div>
+
+
+            <div class="ElectronicD-item">
+                <img src="assets/product2.4.jpg" alt="Aircon Timer">
+                <h4>Aircon Timer</h4>
+                <p>An energy-saving timer for window-type air conditioners (up to 3HP) with programmable
+                    on/off settings and a built-in fan outlet for added comfort.</p>
+                <button class="btn open-modal" data-product="aircontimer">View Details</button>
+            </div>
+        </div>
+
+        <div class="ElectronicD-grid">
+
+            <div class="ElectronicD-item">
+                <img src="assets/product2.5.jpg" alt="Automatic Night Light">
+                <h4>Automatic Night Light</h4>
+                <p>A sensor-based lighting controller that automatically turns lights on at dusk and
+                    off at dawn, compatible with CFL and LED bulbs up to 80 watts.</p>
+                <button class="btn open-modal" data-product="nightlight">View Details</button>
+            </div>
+
+
+            <div class="ElectronicD-item">
+                <img src="assets/product2.6.jpg" alt="Power on Delay">
+                <h4>Power on Delay</h4>
+                <p>A protection device that delays power restoration to appliances after brownouts,
+                    allowing voltage stabilization and preventing compressor damage in refrigerators,
+                    TVs, and audio systems.</p>
+                <button class="btn open-modal" data-product="powerondelay">View Details</button>
+            </div>
+        </div>
+
+        <div id="product-modal" class="modal">
+            <div class="modal-dialog">
+                <button class="modal-close">&times;</button>
+
+                <div class="modal-left">
+                    <img class="modal-img" src="" alt="">
+                </div>
+
+                <div class="modal-right">
+                    <h2 class="modal-title"></h2>
+                    <p class="modal-desc"></p>
+
+                    <div class="modal-section section-features">
+                        <h3>Features</h3>
+                        <ul></ul>
+                    </div>
+
+                    <div class="modal-section section-inclusion">
+                        <h3>Inclusions</h3>
+                        <ul></ul>
+                    </div>
+
+                    <div class="modal-section section-complete">
+                        <h3>Complete Set</h3>
+                        <ul></ul>
+                    </div>
+
+                    <div class="modal-section section-standard">
+                        <h3>Standard Set</h3>
+                        <ul></ul>
+                    </div>
+
+                    <div class="modal-section section-technical">
+                        <h3>Technical Specifications</h3>
+                        <ul></ul>
+                    </div>
+
+                    <div class="modal-buttons">
+                        <button class="btn modal-manual-btn" style="margin-top: 20px; display: none;">Product
+                            Manual</button>
+                        <button class="btn modal-compatibility-btn"
+                            style="margin-top: 20px; display: none;">Compatibility List</button>
+                        <button class="btn modal-map-btn" style="margin-top: 20px; display: none;">View Locations
+                            Map</button>
+                    </div>
+
+                    <!-- Map container -->
+                    <div class="map-container" style="display: none;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h2>For order, you may reach us through:</h2>
+            <li>Km 26 Sumulong Highway, The Richdale Subdivision, Antipolo City, Rizal</li>
+            <li>+63917-667-3864 / +63918-271-5950</li>
+            <li>+632-8661-4108 / +632-8571-6530</li>
+            <li>marketing@innovatronix.com</li> <br>
+
+            <button class="btn" onclick="document.getElementById('works').scrollIntoView({behavior:'smooth'});">Product
+                Manual</button><br><br>
+        </div>
+    </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-wrap">
+
+            <div class="footer-top">
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <div class="brand-row">
+                        <img src="assets/logo.jpg" alt="innovatronix logo" width="40" height="40">
+                        <span class="brand-name">Innovatronix</span>
+                    </div>
+
+                    <p class="brand-desc">
+                        Leading Philippine manufacturer of electronic scoreboards, imaging solutions, and power
+                        electronics since 1987.
+                    </p>
+
+                    <div class="socials">
+                        <a href="https://www.facebook.com/Innovatronix" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" aria-label="X">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/innovatronix-inc-" target="_blank"
+                            rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://www.youtube.com/user/innovatronix" aria-label="YouTube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div class="footer-links">
+                    <h4>Products</h4>
+                    <a href="product1.html">Electronic Scoreboards</a>
+                    <a href="product2.html">Power Solutions</a>
+                    <a href="product3.html">Photography Accessories</a>
+                    <a href="product4.html">Tronix Imaging</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Solutions</h4>
+                    <a href="#">Sports Venues</a>
+                    <a href="#">Events</a>
+                    <a href="#">Schools &amp; Institutions</a>
+                    <a href="#">Export Solutions</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Online Store</h4>
+                    <a href="https://www.innovatronix.com/shop/">Shopify</a>
+                    <a
+                        href="https://www.amazon.com/s?k=Innovatronix%2BInc&fbclid=IwAR2pZZyaT3_jooU_qqUYKgOxwjG9O96bOXOiO9OzBogqBX-oLMH4z9tg8AA&ref=bl_dp_s_web_0">Amazon</a>
+                    <a
+                        href="https://www.lazada.com.ph/shop/innovatronix-inc?path=index.htm&lang=en&pageTypeId=1">Lazada</a>
+                    <a href="https://shopee.ph/innovatronixinc?is_from_login=true">Shoppee</a>
+                    <a href="https://www.tiktok.com/@innovatronixincorporated">Tiktok</a>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+
+                    <div class="contact-row">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+63 (02) 8640 5888</span>
+                    </div>
+
+                    <div class="contact-row">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>info@innovatronix.com</span>
+                    </div>
+
+                    <div class="contact-row">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>
+                            Km 26 Sumulong Highway,<br />
+                            The Richdale Subdivision,<br />
+                            Antipolo, Rizal, Philippines
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom -->
+            <div class="footer-bottom">
+                <p>© 2025 Innovatronix, Inc. All rights reserved. | Est. 1987</p>
+
+                <div class="bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Shipping Policy</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="backend/hamburger.js"></script>
+    <script src="backend/productmodal.js"></script>
+</body>
+
+</html>
